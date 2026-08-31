@@ -41,8 +41,10 @@ cd <repository-name>
 
 
 # Install dependencies
-```bash
+
 bun install
+
+bun run dev
 ```
 
 #Start the development server:
