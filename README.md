@@ -37,7 +37,7 @@ Before setting up the project, make sure you have the following installed:
 git clone <repository-url>
 cd <repository-name>
 
-
+````
 
 
 ```bash
@@ -46,11 +46,12 @@ cd <repository-name>
 bun install
 ```
 
-```
+
 
 #Start the development server:
 ```bash
 bun run dev
+```
 
 Create a `.env.local` file in the project root and add the required environment variables:
 
