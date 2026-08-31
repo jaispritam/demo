@@ -51,7 +51,7 @@ bun install
 #Start the development server:
 ```bash
 bun run dev
-```
+
 Create a `.env.local` file in the project root and add the required environment variables:
 
 ```env
