@@ -45,7 +45,9 @@ bun install
 Create a `.env.local` file in the project root and add the required environment variables provided for local development.
 
 ```env
-# Add the required project environment variables here
+SUPABASE_URL=
+SUPABASE_PUBLISHABLE_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
 ```
 
 > **Important:** Never commit `.env.local` or expose sensitive environment variables or secret keys in the repository.
