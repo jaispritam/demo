@@ -42,12 +42,9 @@ Create a `.env.local` file in the project root and add the environment variables
 SUPABASE_URL=
 SUPABASE_PUBLISHABLE_KEY=
 SUPABASE_SERVICE_ROLE_KEY=
-BIBLE_ADMIN_USERNAME=
-BIBLE_ADMIN_PASSWORD=
-BIBLE_ADMIN_SESSION_SECRET=
-# Optional — only for the Google Search Console sitemap feature:
-# LOVABLE_API_KEY=
-# GOOGLE_SEARCH_CONSOLE_API_KEY=
+ADMIN_PASSWORD=        # full admin access
+STAFF_PASSWORD=        # limited "staff" role (summit / student-hub edits)
+SESSION_SECRET=        # signs the admin session cookie
 ```
 
 > **Important:** Never commit `.env.local` or expose sensitive environment variables or secret keys in the repository.
