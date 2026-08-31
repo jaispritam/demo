@@ -39,10 +39,8 @@ cd <repository-name>
 
 ````
 
-
-```bash
 # Install dependencies
-
+```bash
 bun install
 ```
 
