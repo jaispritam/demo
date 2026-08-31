@@ -54,6 +54,14 @@ bun run dev
 Create a `.env.local` file in the project root and add the required environment variables:
 
 ```env
+SUPABASE_URL=
+SUPABASE_PUBLISHABLE_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+ADMIN_PASSWORD=
+STAFF_PASSWORD=
+SESSION_SECRET=
+
+````
 ## 📚 Documentation
 
 For detailed information about the project, including its architecture, development workflow, configuration, and project-specific guidelines, please refer to:
