@@ -39,7 +39,15 @@ bun install
 Create a `.env.local` file in the project root and add the environment variables required by the project.
 
 ```env
-# Add the required project environment variables here
+SUPABASE_URL=
+SUPABASE_PUBLISHABLE_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+BIBLE_ADMIN_USERNAME=
+BIBLE_ADMIN_PASSWORD=
+BIBLE_ADMIN_SESSION_SECRET=
+# Optional — only for the Google Search Console sitemap feature:
+# LOVABLE_API_KEY=
+# GOOGLE_SEARCH_CONSOLE_API_KEY=
 ```
 
 > **Important:** Never commit `.env.local` or expose sensitive environment variables or secret keys in the repository.
