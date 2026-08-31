@@ -1,27 +1,22 @@
-# ICPF Pune 🚀
+# Disciples Community 🚀
 
-> A modern digital platform for ICPF Pune, designed to connect with college students, showcase its mission and activities, and provide information about events, campaigns, resources, and opportunities to engage.
+> A modern digital platform for Disciples Community, a disciple-making movement starting in Pune and reaching toward the nations, with a focus on making and multiplying disciples of Jesus Christ.
 
 ## 📸 Preview
 
-[Visit ICPF Pune](https://icpfpune.org/)
+[Visit Disciples Community](https://disciplescommunity.org/)
+
 
 ## 🛠️ Tech Stack
 
 - **TypeScript** — Primary programming language.
 - **React** — Frontend UI development.
 - **TanStack Start** — Full-stack React framework and application architecture.
-- **TanStack Router** — Type-safe routing and navigation.
-- **TanStack Query** — Data fetching and server-state management.
-- **Supabase** — Backend and database services.
+- **Supabase** — Backend and data services.
 - **Bun** — JavaScript runtime and package manager.
 - **Vite** — Development server and build tooling.
 - **Tailwind CSS** — Utility-first styling.
-- **Radix UI** — Accessible UI primitives and components.
-- **React Hook Form** — Form management.
-- **Zod** — Schema validation.
-- **Vercel** — Production deployment platform.
-
+- **Vercel** — Deployment platform.
 
 ## ⚙️ Prerequisites
 
@@ -37,34 +32,41 @@ Before setting up the project, make sure you have the following installed:
 git clone <repository-url>
 cd <repository-name>
 
-````
-
 # Install dependencies
-```bash
 bun install
 ```
 
+Create a `.env.local` file in the project root and add the environment variables required by the project.
 
+```env
+# Add the required project environment variables here
+```
 
-#Start the development server:
+> **Important:** Never commit `.env.local` or expose sensitive environment variables or secret keys in the repository.
+
+## 💻 Usage
+
+Start the development server:
+
 ```bash
 bun run dev
 ```
 
-Create a `.env.local` file in the project root and add the required environment variables:
+Create a production build:
 
-```env
-SUPABASE_URL=
-SUPABASE_PUBLISHABLE_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-ADMIN_PASSWORD=
-STAFF_PASSWORD=
-SESSION_SECRET=
+```bash
+bun run build
+```
 
-````
+Preview the production build:
+
+```bash
+bun run preview
+```
+
 ## 📚 Documentation
 
-For detailed information about the project, including its architecture, development workflow, configuration, and project-specific guidelines, please refer to:
+For detailed information about the project's architecture, development workflow, configuration, onboarding, and knowledge-transfer information, see:
 
 - [KNOWLEDGE-TRANSFER.md](./KNOWLEDGE-TRANSFER.md)
 
@@ -72,22 +74,22 @@ For detailed information about the project, including its architecture, developm
 
 Contributions and improvements are welcome.
 
-Before making changes:
-
 1. Create a new branch from the appropriate base branch.
 2. Make your changes and test them locally.
 3. Commit your changes with a clear and descriptive commit message.
 4. Push your branch to the repository.
 5. Open a Pull Request for review.
 
-Please do not commit sensitive information, `.env.local`, secret keys, or unnecessary generated/dependency files.
+Please do not commit sensitive information, `.env.local`, secret keys, or unnecessary generated or dependency files.
 
 ## 📄 License
 
-This project is developed and maintained for **ICPF Pune**.
+No open-source license is currently specified in the repository.
 
-The licensing and usage of this project are subject to the policies and permissions of ICPF Pune.
+The project is maintained for **Disciples Community**, and its code and content should not be redistributed or reused without appropriate permission.
 
 ## ✉️ Contact
-**ICPF Pune**
-Website: [https://icpfpune.org/](https://icpfpune.org/)
+
+**Disciples Community**
+
+Website: [https://disciplescommunity.org/](https://disciplescommunity.org/)
