@@ -1,10 +1,10 @@
-# Disciples Community 🚀
+# SURAKSHA India 🚦
 
-> A modern digital platform for Disciples Community, a disciple-making movement starting in Pune and reaching toward the nations, with a focus on making and multiplying disciples of Jesus Christ.
+> A premium, modern, mobile-first digital platform for SURAKSHA – Traffic Safety Awareness Campaign, a citizen-led road safety movement initiated by Nation Change Makers to promote safer roads and responsible road behaviour.
 
 ## 📸 Preview
 
-[Visit Disciples Community](https://disciplescommunity.org/)
+[Visit SURAKSHA India](https://surakshaindia.org/)
 
 
 ## 🛠️ Tech Stack
@@ -12,11 +12,17 @@
 - **TypeScript** — Primary programming language.
 - **React** — Frontend UI development.
 - **TanStack Start** — Full-stack React framework and application architecture.
-- **Supabase** — Backend and data services.
+- **TanStack Router** — Type-safe routing and navigation.
+- **TanStack Query** — Data fetching and server-state management.
+- **Supabase** — Backend and database services.
 - **Bun** — JavaScript runtime and package manager.
 - **Vite** — Development server and build tooling.
-- **Tailwind CSS** — Utility-first styling.
-- **Vercel** — Deployment platform.
+- **Tailwind CSS** — Utility-first CSS framework.
+- **Radix UI** — Accessible UI primitives and components.
+- **React Hook Form** — Form management and validation.
+- **Zod** — Schema validation.
+- **Vercel** — Production deployment platform.
+
 
 ## ⚙️ Prerequisites
 
@@ -36,15 +42,10 @@ cd <repository-name>
 bun install
 ```
 
-Create a `.env.local` file in the project root and add the environment variables required by the project.
+Create a `.env.local` file in the project root and add the required environment variables provided for local development.
 
 ```env
-SUPABASE_URL=
-SUPABASE_PUBLISHABLE_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-ADMIN_PASSWORD=        # full admin access
-STAFF_PASSWORD=        # limited "staff" role (summit / student-hub edits)
-SESSION_SECRET=        # signs the admin session cookie
+# Add the required project environment variables here
 ```
 
 > **Important:** Never commit `.env.local` or expose sensitive environment variables or secret keys in the repository.
@@ -57,21 +58,9 @@ Start the development server:
 bun run dev
 ```
 
-Create a production build:
-
-```bash
-bun run build
-```
-
-Preview the production build:
-
-```bash
-bun run preview
-```
-
 ## 📚 Documentation
 
-For detailed information about the project's architecture, development workflow, configuration, onboarding, and knowledge-transfer information, see:
+For detailed information about the project, including its architecture, development workflow, configuration, and knowledge-transfer information, see:
 
 - [KNOWLEDGE-TRANSFER.md](./KNOWLEDGE-TRANSFER.md)
 
@@ -89,12 +78,14 @@ Please do not commit sensitive information, `.env.local`, secret keys, or unnece
 
 ## 📄 License
 
-No open-source license is currently specified in the repository.
+This project is developed and maintained for **SURAKSHA India**.
 
-The project is maintained for **Disciples Community**, and its code and content should not be redistributed or reused without appropriate permission.
+The licensing and usage of this project are subject to the policies and permissions of Nation Change Makers.
 
 ## ✉️ Contact
 
-**Disciples Community**
+**SURAKSHA India**
 
-Website: [https://disciplescommunity.org/](https://disciplescommunity.org/)
+Traffic Safety Awareness Campaign
+
+Website: [https://surakshaindia.org/](https://surakshaindia.org/)
